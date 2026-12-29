@@ -6,9 +6,8 @@ import { useState } from "react";
 
 const navigation = [
   { name: "World Cup 2027", href: "/world-cup-2027", featured: true },
-  { name: "Sports", href: "/sports" },
-  { name: "Cricket", href: "/sports/cricket" },
-  { name: "Tennis", href: "/sports/tennis" },
+  { name: "Cricket", href: "/cricket" },
+  { name: "Tennis", href: "/tennis" },
   { name: "Safari & Holidays", href: "/safari-holidays" },
   { name: "Group Travel", href: "/group-travel" },
   { name: "Partners", href: "/travel-partners" },

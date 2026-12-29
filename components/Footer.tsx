@@ -21,10 +21,9 @@ export default function Footer() {
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-[#18A6A6]">Explore</h2>
           <div className="mt-5 flex flex-col gap-3 text-sm text-white/75">
-            <Link href="/sports" className="hover:text-white">All Sports</Link>
             <Link href="/world-cup-2027" className="hover:text-white">World Cup 2027</Link>
-            <Link href="/sports/cricket" className="hover:text-white">Cricket Experiences</Link>
-            <Link href="/sports/tennis" className="hover:text-white">Tennis Experiences</Link>
+            <Link href="/cricket" className="hover:text-white">Cricket Experiences</Link>
+            <Link href="/tennis" className="hover:text-white">Tennis Experiences</Link>
             <Link href="/safari-holidays" className="hover:text-white">Safari & Holidays</Link>
           </div>
         </div>
