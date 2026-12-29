@@ -15,14 +15,14 @@ const experiences = [
   {
     title: "Cricket Academy Experiences",
     description: "Training visits, coaching camps and international club exchanges.",
-    href: "/cricket",
+    href: "/sports/cricket",
     image: "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Cricketer preparing to bat",
   },
   {
     title: "Tennis Academy Experiences",
     description: "Junior camps and academy visits with memorable family travel.",
-    href: "/tennis",
+    href: "/sports/tennis",
     image: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Tennis player on an outdoor court",
   },
