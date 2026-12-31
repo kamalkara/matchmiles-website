@@ -19,7 +19,7 @@ export const worldCupPackages: WorldCupPackage[] = [
     title: "Cricket & Johannesburg Discovery",
     duration: "7 days",
     price: "R29,900",
-    image: "https://images.unsplash.com/photo-1597149317181-0ca5cf86e6df?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/johannesburg-skyline.jpg",
     imageAlt: "Johannesburg city skyline",
     destinations: ["Johannesburg", "Soweto"],
     itinerary: [
@@ -101,8 +101,8 @@ export const safariExperiences: SafariExperience[] = [
     duration: "8-12 days",
     destinations: ["Kruger region", "Cape Town"],
     activities: ["Safari opportunities", "Private touring", "Coastal leisure"],
-    image: "https://images.unsplash.com/photo-1547471080-7cc2caa471b6?auto=format&fit=crop&w=1400&q=85",
-    imageAlt: "Luxury safari landscape",
+    image: "/images/kruger-elephants.jpg",
+    imageAlt: "Elephants beside a river in Kruger National Park",
   },
   {
     name: "Group Safari",

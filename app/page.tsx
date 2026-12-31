@@ -59,9 +59,9 @@ const benefits = [
 ];
 
 const destinations = [
-  ["Johannesburg", "Sport, culture and city discovery", "https://images.unsplash.com/photo-1597149317181-0ca5cf86e6df?auto=format&fit=crop&w=700&q=85"],
+  ["Johannesburg", "Sport, culture and city discovery", "/images/johannesburg-skyline.jpg"],
   ["Cape Town", "Coastal beauty and iconic landscapes", "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=700&q=85"],
-  ["Sun City", "Resort experiences and entertainment", "https://images.unsplash.com/photo-1547471080-7cc2caa471b6?auto=format&fit=crop&w=700&q=85"],
+  ["Sun City", "Resort experiences and entertainment", "/images/sun-city-lost-palace.jpg"],
   ["Pilanesberg", "Wildlife close to the North West region", "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=700&q=85"],
   ["Kruger National Park", "World-class safari landscapes", "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=700&q=85"],
   ["Zimbabwe", "Southern Africa adventure and heritage", "https://images.unsplash.com/photo-1576485290814-1c72aa4bbb8e?auto=format&fit=crop&w=700&q=85"],
